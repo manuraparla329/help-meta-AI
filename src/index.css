@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f4f7;
+  --color-line: #e2e6ec;
+  --color-ink: #0f172a;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748b;
+  --color-accent: #0f766e;
+  --color-accent-hover: #0d625b;
+  --color-accent-soft: #ecf7f6;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Tabular numerals across financial values, IDs, and logs */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.app-colorful-bg {
+  background-color: #eef6f8;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(45, 212, 191, 0.34) 0px, transparent 48%),
+    radial-gradient(at 88% 8%, rgba(56, 189, 248, 0.34) 0px, transparent 46%),
+    radial-gradient(at 92% 84%, rgba(251, 146, 60, 0.28) 0px, transparent 50%),
+    radial-gradient(at 14% 88%, rgba(167, 139, 250, 0.28) 0px, transparent 52%),
+    radial-gradient(at 52% 48%, rgba(253, 224, 71, 0.16) 0px, transparent 58%);
+  background-attachment: fixed;
+}
+
+/* Subtle custom scrollbars for chat and admin tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "HelpMate AI",
+  "description": "Customer support agent with backend-enforced human approval for high-value refunds above ₹1,000, order tracking, escalations, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,711 @@
+{
+  "orders": [
+    {
+      "id": "1025",
+      "customerName": "Ananya Sharma",
+      "customerEmail": "ananya.sharma@example.in",
+      "productName": "Sage LED Wireless Desk Lamp",
+      "category": "Home & Lighting",
+      "price": 800,
+      "quantity": 1,
+      "status": "Delivered",
+      "orderedAt": "2026-12-14T08:59:14.969Z",
+      "deliveredAt": "2026-12-19T08:59:14.969Z",
+      "expectedDelivery": "2026-12-19T08:59:14.969Z",
+      "carrier": "BlueDart Express",
+      "trackingNumber": "BD-88410259",
+      "shippingCity": "Bengaluru",
+      "paymentMethod": "UPI",
+      "imageUrl": "/src/assets/images/product_desk_lamp_1798016106803.jpg",
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-14T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Packed & dispatched",
+          "location": "Bengaluru Warehouse",
+          "timestamp": "2026-12-16T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Out for delivery",
+          "location": "Indiranagar Hub",
+          "timestamp": "2026-12-19T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Bengaluru",
+          "timestamp": "2026-12-19T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1026",
+      "customerName": "Rohan Kulkarni",
+      "customerEmail": "rohan.k@example.in",
+      "productName": "Chrono Slate Smartwatch",
+      "category": "Wearables",
+      "price": 2499,
+      "quantity": 1,
+      "status": "Delivered",
+      "orderedAt": "2026-12-12T08:59:14.969Z",
+      "deliveredAt": "2026-12-18T08:59:14.969Z",
+      "expectedDelivery": "2026-12-18T08:59:14.969Z",
+      "carrier": "Delhivery Air",
+      "trackingNumber": "DL-40910261",
+      "shippingCity": "Pune",
+      "paymentMethod": "Credit Card",
+      "imageUrl": "/src/assets/images/product_smartwatch_1798016109019.jpg",
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-12T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Mumbai Fulfillment Center",
+          "timestamp": "2026-12-14T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Arrived at local hub",
+          "location": "Pune Baner Hub",
+          "timestamp": "2026-12-17T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Pune",
+          "timestamp": "2026-12-18T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1027",
+      "customerName": "Meera Nair",
+      "customerEmail": "meera.nair@example.in",
+      "productName": "Aura Studio Over-Ear Headphones",
+      "category": "Audio",
+      "price": 3200,
+      "quantity": 1,
+      "status": "Refund Pending",
+      "orderedAt": "2026-12-11T08:59:14.969Z",
+      "deliveredAt": "2026-12-17T08:59:14.969Z",
+      "expectedDelivery": "2026-12-17T08:59:14.969Z",
+      "carrier": "BlueDart Express",
+      "trackingNumber": "BD-77310274",
+      "shippingCity": "Kochi",
+      "paymentMethod": "Credit Card",
+      "imageUrl": "/src/assets/images/product_headphones_1798016104933.jpg",
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-11T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Chennai Hub",
+          "timestamp": "2026-12-13T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Out for delivery",
+          "location": "Kochi Central Hub",
+          "timestamp": "2026-12-17T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Kochi",
+          "timestamp": "2026-12-17T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1028",
+      "customerName": "Vikram Patel",
+      "customerEmail": "vikram.patel@example.in",
+      "productName": "Slate Canvas Travel Backpack",
+      "category": "Travel Gear",
+      "price": 1850,
+      "quantity": 1,
+      "status": "Delivered",
+      "orderedAt": "2026-11-01T08:59:14.969Z",
+      "deliveredAt": "2026-11-08T08:59:14.969Z",
+      "expectedDelivery": "2026-11-08T08:59:14.969Z",
+      "carrier": "DTDC Priority",
+      "trackingNumber": "DT-61210288",
+      "shippingCity": "Ahmedabad",
+      "paymentMethod": "Debit Card",
+      "imageUrl": "/src/assets/images/product_travel_backpack_1798016108757.jpg",
+      "refundableEligible": false,
+      "nonRefundableReason": "Delivered 45 days ago, outside the 30-day return window.",
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-11-01T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Surat Hub",
+          "timestamp": "2026-11-04T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Out for delivery",
+          "location": "Ahmedabad West",
+          "timestamp": "2026-11-08T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Ahmedabad",
+          "timestamp": "2026-11-08T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1029",
+      "customerName": "Karthik Reddy",
+      "customerEmail": "karthik.r@example.in",
+      "productName": "Insulated Travel Mug (450 ml)",
+      "category": "Kitchen & Drinkware",
+      "price": 650,
+      "quantity": 1,
+      "status": "Shipped",
+      "orderedAt": "2026-12-20T08:59:14.969Z",
+      "deliveredAt": null,
+      "expectedDelivery": "2026-12-25T08:59:14.969Z",
+      "carrier": "Delhivery Surface",
+      "trackingNumber": "DL-55210290",
+      "shippingCity": "Hyderabad",
+      "paymentMethod": "UPI",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-20T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Packed & dispatched",
+          "location": "Bengaluru Warehouse",
+          "timestamp": "2026-12-21T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "In transit",
+          "location": "Anantapur Sorting Facility",
+          "timestamp": "2026-12-22T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Estimated delivery",
+          "location": "Hyderabad",
+          "timestamp": "2026-12-25T08:59:14.969Z",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "1030",
+      "customerName": "Priya Menon",
+      "customerEmail": "priya.menon@example.in",
+      "productName": "Walnut Keyboard Wrist Rest",
+      "category": "Desk Accessories",
+      "price": 1000,
+      "quantity": 1,
+      "status": "Delivered",
+      "orderedAt": "2026-12-15T08:59:14.969Z",
+      "deliveredAt": "2026-12-20T08:59:14.969Z",
+      "expectedDelivery": "2026-12-20T08:59:14.969Z",
+      "carrier": "BlueDart Express",
+      "trackingNumber": "BD-30410302",
+      "shippingCity": "Chennai",
+      "paymentMethod": "UPI",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-15T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Coimbatore Hub",
+          "timestamp": "2026-12-17T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Out for delivery",
+          "location": "Chennai South",
+          "timestamp": "2026-12-20T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Chennai",
+          "timestamp": "2026-12-20T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1031",
+      "customerName": "Devika Joshi",
+      "customerEmail": "devika.joshi@example.in",
+      "productName": "Compact Bluetooth Speaker",
+      "category": "Audio",
+      "price": 2000,
+      "quantity": 1,
+      "status": "Delivered",
+      "orderedAt": "2026-12-13T08:59:14.969Z",
+      "deliveredAt": "2026-12-18T08:59:14.969Z",
+      "expectedDelivery": "2026-12-18T08:59:14.969Z",
+      "carrier": "Ecom Express",
+      "trackingNumber": "EC-91810315",
+      "shippingCity": "Jaipur",
+      "paymentMethod": "Net Banking",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-13T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Gurugram Warehouse",
+          "timestamp": "2026-12-15T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Arrived at local hub",
+          "location": "Jaipur Malviya Nagar",
+          "timestamp": "2026-12-17T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Jaipur",
+          "timestamp": "2026-12-18T08:59:14.969Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1032",
+      "customerName": "Arjun Verma",
+      "customerEmail": "arjun.v@example.in",
+      "productName": "Braided USB-C Charging Hub",
+      "category": "Cables & Power",
+      "price": 950,
+      "quantity": 1,
+      "status": "Processing",
+      "orderedAt": "2026-12-22T08:59:14.969Z",
+      "deliveredAt": null,
+      "expectedDelivery": "2026-12-27T08:59:14.969Z",
+      "carrier": "Pending assignment",
+      "trackingNumber": "Pending",
+      "shippingCity": "New Delhi",
+      "paymentMethod": "UPI",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-22T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Packing in progress",
+          "location": "Noida Fulfillment Center",
+          "timestamp": "2026-12-22T20:59:14.969Z",
+          "completed": false
+        },
+        {
+          "label": "Shipped",
+          "location": "Pending dispatch",
+          "timestamp": "2026-12-24T08:59:14.969Z",
+          "completed": false
+        },
+        {
+          "label": "Estimated delivery",
+          "location": "New Delhi",
+          "timestamp": "2026-12-27T08:59:14.969Z",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": "1033",
+      "customerName": "Neha Deshmukh",
+      "customerEmail": "neha.d@example.in",
+      "productName": "Noise-Isolating Wireless Earbuds",
+      "category": "Audio",
+      "price": 1450,
+      "quantity": 1,
+      "status": "Refund Pending",
+      "orderedAt": "2026-12-16T08:59:14.969Z",
+      "deliveredAt": "2026-12-21T08:59:14.969Z",
+      "expectedDelivery": "2026-12-21T08:59:14.969Z",
+      "carrier": "Delhivery Air",
+      "trackingNumber": "DL-22010339",
+      "shippingCity": "Mumbai",
+      "paymentMethod": "Credit Card",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 0,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-16T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Bhiwandi Warehouse",
+          "timestamp": "2026-12-18T08:59:14.969Z",
+          "completed": true
+        },
+        {
+          "label": "Out for delivery",
+          "location": "Andheri West Hub",
+          "timestamp": "2026-12-21T08:59:14.970Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Mumbai",
+          "timestamp": "2026-12-21T08:59:14.970Z",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "1034",
+      "customerName": "Siddharth Rao",
+      "customerEmail": "siddharth.rao@example.in",
+      "productName": "Ergonomic Anti-Fatigue Desk Mat",
+      "category": "Desk Accessories",
+      "price": 2100,
+      "quantity": 1,
+      "status": "Refunded",
+      "orderedAt": "2026-12-09T08:59:14.970Z",
+      "deliveredAt": "2026-12-14T08:59:14.970Z",
+      "expectedDelivery": "2026-12-14T08:59:14.970Z",
+      "carrier": "BlueDart Express",
+      "trackingNumber": "BD-66110344",
+      "shippingCity": "Bengaluru",
+      "paymentMethod": "Credit Card",
+      "imageUrl": null,
+      "refundableEligible": true,
+      "refundedAmount": 2100,
+      "trackingSteps": [
+        {
+          "label": "Order placed",
+          "location": "Online Store",
+          "timestamp": "2026-12-09T08:59:14.970Z",
+          "completed": true
+        },
+        {
+          "label": "Dispatched",
+          "location": "Bengaluru Warehouse",
+          "timestamp": "2026-12-11T08:59:14.970Z",
+          "completed": true
+        },
+        {
+          "label": "Delivered",
+          "location": "Bengaluru",
+          "timestamp": "2026-12-14T08:59:14.970Z",
+          "completed": true
+        },
+        {
+          "label": "Refund approved & processed",
+          "location": "Finance Operations",
+          "timestamp": "2026-12-21T08:59:14.970Z",
+          "completed": true
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "maxAutoRefundInr": 1000,
+    "returnWindowDays": 30,
+    "processingTimeBusinessDays": "3–5 business days",
+    "eligibleReasons": [
+      "Damaged product received on delivery",
+      "Defective or non-working item",
+      "Wrong item or missing accessories",
+      "Order cancelled before shipment dispatch"
+    ],
+    "nonRefundableItems": [
+      "Orders delivered more than 30 days ago",
+      "Final-sale, clearance, or opened hygiene products",
+      "Orders that have already received a full refund",
+      "Items damaged due to customer misuse after delivery"
+    ],
+    "escalationRules": [
+      "Repeated delivery failures or lost shipment claims",
+      "Disputed refund rejections or policy exceptions",
+      "Safety hazards, counterfeit reports, or legal threats",
+      "Partial refund disputes on multi-item orders"
+    ],
+    "summary": "Eligible refunds up to ₹1,000 are processed automatically within minutes. Eligible refunds strictly above ₹1,000 are paused and require review by an authorized human support administrator before payout.",
+    "updatedAt": "2026-12-22T08:59:14.969Z"
+  },
+  "refunds": [
+    {
+      "id": "REF-4001",
+      "orderId": "1027",
+      "productName": "Aura Studio Over-Ear Headphones",
+      "customerName": "Meera Nair",
+      "amount": 3200,
+      "reason": "Left ear cup hinge arrived cracked inside the shipping box.",
+      "status": "PENDING_APPROVAL",
+      "channel": "AI_AGENT",
+      "requiresHumanApproval": true,
+      "policyChecks": [
+        {
+          "rule": "Return window (30 days)",
+          "passed": true,
+          "detail": "Delivered 6 days ago."
+        },
+        {
+          "rule": "Refund amount within order total",
+          "passed": true,
+          "detail": "Requested ₹3,200 of ₹3,200."
+        },
+        {
+          "rule": "Auto-refund threshold (≤ ₹1,000)",
+          "passed": false,
+          "detail": "Amount ₹3,200 exceeds ₹1,000 limit; human approval required."
+        }
+      ],
+      "createdAt": "2026-12-22T04:11:14.970Z",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "decisionNote": null,
+      "conversationId": "conv-seed-1",
+      "referenceCode": "HM-REF-1027-A"
+    },
+    {
+      "id": "REF-4002",
+      "orderId": "1033",
+      "productName": "Noise-Isolating Wireless Earbuds",
+      "customerName": "Neha Deshmukh",
+      "amount": 1450,
+      "reason": "Right earbud fails to charge inside the case.",
+      "status": "PENDING_APPROVAL",
+      "channel": "AI_AGENT",
+      "requiresHumanApproval": true,
+      "policyChecks": [
+        {
+          "rule": "Return window (30 days)",
+          "passed": true,
+          "detail": "Delivered 2 days ago."
+        },
+        {
+          "rule": "Refund amount within order total",
+          "passed": true,
+          "detail": "Requested ₹1,450 of ₹1,450."
+        },
+        {
+          "rule": "Auto-refund threshold (≤ ₹1,000)",
+          "passed": false,
+          "detail": "Amount ₹1,450 exceeds ₹1,000 limit; human approval required."
+        }
+      ],
+      "createdAt": "2026-12-22T18:35:14.970Z",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "decisionNote": null,
+      "conversationId": null,
+      "referenceCode": "HM-REF-1033-B"
+    },
+    {
+      "id": "REF-4000",
+      "orderId": "1034",
+      "productName": "Ergonomic Anti-Fatigue Desk Mat",
+      "customerName": "Siddharth Rao",
+      "amount": 2100,
+      "reason": "Received torn seam along top edge.",
+      "status": "APPROVED",
+      "channel": "AI_AGENT",
+      "requiresHumanApproval": true,
+      "policyChecks": [
+        {
+          "rule": "Return window (30 days)",
+          "passed": true,
+          "detail": "Delivered 9 days ago."
+        },
+        {
+          "rule": "Refund amount within order total",
+          "passed": true,
+          "detail": "Requested ₹2,100 of ₹2,100."
+        },
+        {
+          "rule": "Human approval verified",
+          "passed": true,
+          "detail": "Approved by Support Manager after photo review."
+        }
+      ],
+      "createdAt": "2026-12-20T08:59:14.970Z",
+      "reviewedBy": "Support Operations Lead",
+      "reviewedAt": "2026-12-21T08:59:14.970Z",
+      "decisionNote": "Verified torn seam photo; full refund released to original card.",
+      "conversationId": null,
+      "referenceCode": "HM-REF-1034-C"
+    }
+  ],
+  "escalations": [
+    {
+      "id": "ESC-2001",
+      "orderId": "1028",
+      "customerName": "Vikram Patel",
+      "reason": "Customer requesting policy exception on defective zipper after 45 days of delivery.",
+      "priority": "Medium",
+      "status": "OPEN",
+      "summary": "Automated check denied refund due to 30-day window. Customer cited recurring zipper fault and asked for a supervisor.",
+      "createdAt": "2026-12-22T13:47:14.970Z",
+      "assignedTo": null,
+      "resolutionNote": null,
+      "resolvedAt": null,
+      "conversationId": null
+    }
+  ],
+  "approvalLogs": [
+    {
+      "id": "LOG-9004",
+      "timestamp": "2026-12-22T18:35:14.970Z",
+      "actor": "HelpMate Agent",
+      "role": "AI_AGENT",
+      "action": "REFUND_PAUSED_FOR_APPROVAL",
+      "orderId": "1033",
+      "refundId": "REF-4002",
+      "amount": 1450,
+      "outcome": "PAUSED",
+      "details": "Order #1033 eligible, but ₹1,450 exceeds the ₹1,000 automatic limit. Queued for admin approval."
+    },
+    {
+      "id": "LOG-9003",
+      "timestamp": "2026-12-22T13:47:14.970Z",
+      "actor": "HelpMate Agent",
+      "role": "AI_AGENT",
+      "action": "ESCALATION_CREATED",
+      "orderId": "1028",
+      "refundId": null,
+      "amount": 1850,
+      "outcome": "ESCALATED",
+      "details": "Customer requested supervisor review for order #1028 outside the 30-day return window."
+    },
+    {
+      "id": "LOG-9002",
+      "timestamp": "2026-12-22T04:11:14.970Z",
+      "actor": "HelpMate Agent",
+      "role": "AI_AGENT",
+      "action": "REFUND_PAUSED_FOR_APPROVAL",
+      "orderId": "1027",
+      "refundId": "REF-4001",
+      "amount": 3200,
+      "outcome": "PAUSED",
+      "details": "Order #1027 eligible, but ₹3,200 exceeds the ₹1,000 automatic limit. Queued for admin approval."
+    },
+    {
+      "id": "LOG-9001",
+      "timestamp": "2026-12-21T08:59:14.970Z",
+      "actor": "Support Operations Lead",
+      "role": "ADMIN",
+      "action": "ADMIN_REFUND_APPROVED",
+      "orderId": "1034",
+      "refundId": "REF-4000",
+      "amount": 2100,
+      "outcome": "APPROVED",
+      "details": "Approved ₹2,100 refund for order #1034. Verified torn seam photo; full refund released to original card."
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-seed-1",
+      "title": "Order #1027 damaged headphones refund",
+      "orderId": "1027",
+      "createdAt": "2026-12-22T04:11:14.970Z",
+      "updatedAt": "2026-12-22T04:11:14.970Z",
+      "messages": [
+        {
+          "id": "msg-seed-1",
+          "role": "user",
+          "content": "My order #1027 headphones arrived with a cracked left ear cup hinge. Can I get a refund of ₹3,200?",
+          "timestamp": "2026-12-22T04:11:14.970Z"
+        },
+        {
+          "id": "msg-seed-2",
+          "role": "assistant",
+          "content": "I checked your order #1027 (Aura Studio Over-Ear Headphones, ₹3,200) and verified that it was delivered 6 days ago, so it is eligible under our 30-day damaged-item refund policy.\n\nBecause ₹3,200 is above our ₹1,000 automatic refund limit, I have paused this request and queued it for human administrator approval under reference REF-4001. You will receive an update as soon as our team reviews it.",
+          "timestamp": "2026-12-22T04:11:14.970Z",
+          "relatedOrderId": "1027",
+          "refundId": "REF-4001",
+          "refundStatus": "PENDING_APPROVAL",
+          "refundAmount": 3200,
+          "toolTrace": [
+            {
+              "tool": "get_order",
+              "label": "Order verified",
+              "status": "ok",
+              "orderId": "1027",
+              "summary": "Order #1027 · Delivered 6 days ago · ₹3,200"
+            },
+            {
+              "tool": "get_refund_policy",
+              "label": "Policy checked",
+              "status": "ok",
+              "summary": "Eligible (within 30-day window) · Auto limit ₹1,000"
+            },
+            {
+              "tool": "issue_refund",
+              "label": "Paused for human approval",
+              "status": "paused",
+              "orderId": "1027",
+              "amount": 3200,
+              "summary": "₹3,200 exceeds ₹1,000 automatic limit · Ref REF-4001"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adminCredential": null
+}
